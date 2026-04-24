@@ -1,0 +1,14 @@
+# Captured handshake files
+captures/
+
+# Wordlists
+wordlists/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.env
